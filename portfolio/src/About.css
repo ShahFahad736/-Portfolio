@@ -1,0 +1,95 @@
+.img img{
+    width: 20vw;
+    border-radius: 1rem;
+    border: 3px solid  #ff6bff ;
+    box-shadow: 0 0 2rem #ff6b6b;
+}
+.about-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    background: #0a0a0a;
+    color: white;
+    padding: 5rem 9% 2rem;
+}
+
+.heading{
+ font-size: 3rem;
+ text-align: left;
+ color: white;
+}
+.heading span{
+    color: #ff6b6b;
+}
+.content{
+    text-align: left;
+}
+.content h3{
+    font-size: 1.5rem;
+    margin: 1rem 0;
+
+}
+.content p{
+    font-size: 1rem;
+    margin: 1rem 0 2rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+.btn{
+        display: inline-block;
+    padding: 1rem 2.8rem;
+    background: #ff6b6b;
+    border-radius: 4rem;
+    box-shadow: 0 0 1rem #ff6b6b;
+    font-size: 1rem;
+    color: #0a0a0a;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.btn:hover{
+    box-shadow: none;
+}
+/* Responsive About Section */
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column; /* Stacks image and text */
+        gap: 2rem;
+        padding: 4rem 5%;
+        text-align: center; /* Centers text for better mobile look */
+    }
+
+    .img img {
+        width: 60vw; /* Larger image on small screens */
+        max-width: 300px;
+    }
+
+    .heading {
+        font-size: 2.2rem;
+        text-align: center; /* Center heading on mobile */
+    }
+
+    .content {
+        text-align: center; /* Center paragraph and button */
+    }
+
+    .content p {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        padding: 0.8rem 2rem;
+    }
+}
+
+/* Small phone adjustment */
+@media (max-width: 480px) {
+    .heading {
+        font-size: 1.8rem;
+    }
+    
+    .img img {
+        width: 70vw;
+    }
+}
+

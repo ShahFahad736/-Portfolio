@@ -1,0 +1,65 @@
+.Project{
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+          
+}
+.project-title{
+    color: #ff6b6b;
+    text-align: center;
+    margin-bottom: 10rem;
+
+}
+.project-card{
+  display: flex; 
+  gap: 20px;
+  justify-Content: center; 
+  flex-Wrap: wrap;
+}
+.project-cards{
+           border:1px solid #ddd;
+            padding:20px;
+            border-Radius: 20px;
+            width:250px;
+            box-Shadow:2px 2px 10px rgba(0,0,0,0.1);
+}
+/* Responsive Projects Section */
+@media (max-width: 768px) {
+    .Project {
+        padding: 5rem 5% 2rem; /* Added padding for spacing */
+    }
+
+    .project-title {
+        font-size: 2.2rem;
+        margin-bottom: 3rem; /* Reduced from 10rem to fit mobile screens */
+    }
+
+    .project-card {
+        gap: 1.5rem; /* Better spacing between stacked cards */
+    }
+
+    .project-cards {
+        width: 100%; /* Cards take full width on mobile */
+        max-width: 350px; /* Prevents cards from getting too wide */
+        padding: 15px;
+        background: #1a1a1a; /* Matches your dark theme better than pure white */
+        border: 1px solid #222;
+    }
+}
+
+/* Small phone adjustment */
+@media (max-width: 480px) {
+    .project-title {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+    
+    .project-cards {
+        width: 90vw; /* Ensures cards don't touch screen edges */
+    }
+}
+
+
+         

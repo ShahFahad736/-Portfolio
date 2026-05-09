@@ -1,0 +1,71 @@
+.skills-section {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #aaa;
+}
+.skills-title span{
+    color: #ff6b6b;
+
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill-item {
+  background-color: #ff6b6b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.skill-item:hover {
+  transform: scale(1.1); /* Hover karne par halka sa bada hoga */
+  background-color: #0056b3;
+}
+/* Responsive Skills Section */
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 60px 5%; /* More breathing room on sides */
+    }
+
+    .title {
+        font-size: 2rem; /* Scaled down heading */
+        margin-bottom: 20px;
+    }
+
+    .skills-list {
+        gap: 10px; /* Tighter gap for smaller screens */
+    }
+
+    .skill-item {
+        padding: 8px 15px; /* Slightly smaller pills */
+        font-size: 0.9rem;
+        flex-grow: 1; /* Allows pills to fill the row on tiny screens */
+        max-width: 150px; 
+    }
+}
+
+/* Fix for hover on touch devices */
+@media (hover: none) {
+    .skill-item:hover {
+        transform: none; /* Prevents "sticky" hover state on mobile taps */
+    }
+}

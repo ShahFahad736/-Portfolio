@@ -1,0 +1,78 @@
+.home-section{
+    background:#0a0a0a;
+    color: white;
+    height: 100vh;
+    margin-top: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-contant{
+ height: 40vh;
+ width: 47vw;
+ padding-left: 4rem;
+
+}
+.home-contant h3{
+    font-weight: 700;
+    font-size: 2rem;
+
+}
+.home-contant h3 span{
+    color: #ff6b6b;
+}
+.home-contant h1{
+font-size: 3.2rem;
+ font-weight: 700;
+    line-height: 1.3;
+}
+.home-contant p span{
+    color: #ff6b6b;
+    font-weight: 600;
+}
+.img img{
+   width: 20vw;
+    border-radius: 1rem;
+    border: 3px solid #ff6bff;
+    box-shadow: 0 0 2rem #ff6b6b;
+}
+/* Tablet and Small Desktop (below 1024px) */
+@media (max-width: 1024px) {
+    .home-contant {
+        width: 60vw;
+        padding-left: 2rem;
+    }
+    .img img {
+        width: 30vw;
+    }
+}
+
+/* Mobile Devices (below 768px) */
+@media (max-width: 768px) {
+    .home-section {
+        flex-direction: column-reverse; /* Puts text below the image */
+        height: auto;
+        padding: 6rem 5% 4rem; /* Adds space for fixed header */
+        text-align: center;
+    }
+
+    .home-contant {
+        width: 100%;
+        padding-left: 0;
+        height: auto;
+        margin-top: 2rem;
+    }
+
+    .home-contant h1 {
+        font-size: 2.5rem; /* Smaller text for mobile */
+    }
+
+    .home-contant h3 {
+        font-size: 1.5rem;
+    }
+
+    .img img {
+        width: 60vw; /* Larger relative size for mobile screens */
+        max-width: 250px;
+    }
+}

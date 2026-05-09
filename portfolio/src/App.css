@@ -1,0 +1,58 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    width: 83vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color :#0a0a0a;
+    position: fixed;
+    border-bottom: 1px solid #222;
+
+}
+.tatile{
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+    font-weight: 700;
+
+
+}
+.tatile:hover{
+    color: #ff6b6b;
+}
+.navbar{
+ background: #0a0a0a;
+ font-size: 1rem;
+ display: flex;
+ gap: 3rem;
+ flex-wrap: wrap;
+ text-decoration: none;
+ padding: 1rem;
+}
+.navbar a:hover{
+    color: #ff6b6b;
+    transition: 1s;
+    border-bottom: 0.1rem;
+}
+/* Responsive Header */
+@media (max-width: 768px) {
+    .header {
+        width: 100vw; /* Full width on mobile */
+        flex-direction: column; /* Stacks logo and nav */
+        padding: 1rem 0;
+        position: relative; /* Consider relative if fixed hides content */
+    }
+    
+    .navbar {
+        gap: 1rem; /* Reduce space between links */
+        justify-content: center;
+        width: 100%;
+    }
+}
+
